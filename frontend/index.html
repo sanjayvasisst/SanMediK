@@ -1,0 +1,524 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SanMediK | Medical Report Intelligence</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<div class="app-shell">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="brand">
+            <div class="brand-icon">
+                <i class="fa-solid fa-staff-snake"></i>
+            </div>
+
+            <div>
+                <h2>SanMediK</h2>
+                <small>MEDICAL INTELLIGENCE</small>
+            </div>
+        </div>
+
+        <div class="sidebar-label">WORKSPACE</div>
+
+        <button class="nav-link active" id="workspaceBtn">
+            <i class="fa-solid fa-layer-group"></i>
+            Report Workspace
+        </button>
+
+        <button class="nav-link" id="newReportBtn">
+            <i class="fa-solid fa-file-circle-plus"></i>
+            New Report
+        </button>
+
+        <div class="sidebar-label document-label">YOUR DOCUMENT</div>
+
+        <div class="document-placeholder" id="sidebarDocument">
+            <div class="placeholder-icon">
+                <i class="fa-regular fa-file-pdf"></i>
+            </div>
+
+            <div>
+                <strong>No report uploaded</strong>
+                <small>Your document will appear here</small>
+            </div>
+        </div>
+
+        <div class="sidebar-bottom">
+
+            <div class="privacy-box">
+                <i class="fa-solid fa-shield-heart"></i>
+
+                <div>
+                    <strong>Document-grounded AI</strong>
+                    <small>Answers based on your uploaded report</small>
+                </div>
+            </div>
+
+            <div class="profile-box">
+                <div class="profile-icon">S</div>
+
+                <div>
+                    <strong>SanMediK</strong>
+                    <small>Medical report companion</small>
+                </div>
+
+                <i class="fa-solid fa-ellipsis"></i>
+            </div>
+
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN -->
+    <main class="main-area">
+
+        <header class="topbar">
+
+            <div>
+                <span class="eyebrow">PERSONAL MEDICAL DOCUMENT WORKSPACE</span>
+                <h1 id="pageTitle">Your report, understood.</h1>
+            </div>
+
+            <div class="topbar-actions">
+
+                <div class="secure-tag">
+                    <i class="fa-solid fa-lock"></i>
+                    Private document session
+                </div>
+
+                <button class="icon-btn" id="deleteReportBtn" title="Delete uploaded report" disabled>
+                    <i class="fa-regular fa-trash-can"></i>
+                </button>
+
+            </div>
+
+        </header>
+
+
+        <!-- EMPTY / UPLOAD STATE -->
+        <section class="upload-section" id="uploadSection">
+
+            <div class="upload-intro">
+
+                <div class="intro-icon">
+                    <i class="fa-solid fa-file-medical"></i>
+                </div>
+
+                <span class="section-kicker">YOUR PERSONAL REPORT ASSISTANT</span>
+
+                <h2>Medical reports can be complicated.<br>
+                    <span>Understanding them shouldn't be.</span>
+                </h2>
+
+                <p>
+                    Upload your medical report and explore its findings,
+                    laboratory results and medical terminology with an
+                    AI assistant that answers using your document.
+                </p>
+
+            </div>
+
+
+            <div class="upload-card">
+
+                <div class="upload-card-top">
+                    <div>
+                        <h3>Upload your medical report</h3>
+                        <p>Start by adding your document to SanMediK.</p>
+                    </div>
+
+                    <div class="pdf-badge">
+                        <i class="fa-solid fa-file-pdf"></i>
+                        PDF
+                    </div>
+                </div>
+
+
+                <label class="drop-zone" id="dropZone" for="fileInput">
+
+                    <input
+                        type="file"
+                        id="fileInput"
+                        accept=".pdf,application/pdf"
+                        hidden
+                    >
+
+                    <div class="upload-symbol">
+                        <i class="fa-solid fa-cloud-arrow-up"></i>
+                    </div>
+
+                    <h4>Drop your report here</h4>
+
+                    <p>or <span>browse files</span> from your device</p>
+
+                    <small>PDF documents only</small>
+
+                </label>
+
+
+                <div class="selected-file" id="selectedFile">
+                    <div class="selected-file-icon">
+                        <i class="fa-solid fa-file-pdf"></i>
+                    </div>
+
+                    <div class="selected-file-info">
+                        <strong id="selectedFileName">report.pdf</strong>
+                        <small id="selectedFileSize">Selected document</small>
+                    </div>
+
+                    <button class="remove-file" id="removeFileBtn" title="Remove file">
+                        <i class="fa-solid fa-xmark"></i>
+                    </button>
+                </div>
+
+
+                <div class="upload-progress" id="uploadProgress">
+
+                    <div class="progress-top">
+                        <span id="progressText">Processing report...</span>
+                        <span id="progressPercent">Please wait</span>
+                    </div>
+
+                    <div class="progress-track">
+                        <div class="progress-fill" id="progressFill"></div>
+                    </div>
+
+                </div>
+
+
+                <button class="primary-btn" id="uploadBtn" disabled>
+                    <span>Analyze my report</span>
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+
+
+                <div class="upload-note">
+                    <i class="fa-solid fa-shield-halved"></i>
+                    <span>
+                        Only upload documents you are authorized to share.
+                        This prototype is not a medical diagnosis tool.
+                    </span>
+                </div>
+
+            </div>
+
+
+            <div class="feature-strip">
+
+                <div class="feature-item">
+                    <i class="fa-solid fa-magnifying-glass-chart"></i>
+                    <div>
+                        <strong>Understand findings</strong>
+                        <small>Explore what your report says</small>
+                    </div>
+                </div>
+
+                <div class="feature-item">
+                    <i class="fa-solid fa-comments"></i>
+                    <div>
+                        <strong>Ask questions</strong>
+                        <small>Chat using your report context</small>
+                    </div>
+                </div>
+
+                <div class="feature-item">
+                    <i class="fa-solid fa-bookmark"></i>
+                    <div>
+                        <strong>Page references</strong>
+                        <small>Find supporting report pages</small>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- REPORT WORKSPACE -->
+        <section class="report-workspace hidden" id="reportWorkspace">
+
+            <div class="report-overview">
+
+                <div class="report-file-symbol">
+                    <i class="fa-solid fa-file-pdf"></i>
+                </div>
+
+                <div class="report-file-info">
+
+                    <span class="section-kicker">ACTIVE MEDICAL DOCUMENT</span>
+
+                    <h2 id="activeFileName">Medical Report.pdf</h2>
+
+                    <p id="activeFileMeta">Your report has been indexed.</p>
+
+                </div>
+
+                <div class="report-status">
+                    <i class="fa-solid fa-circle-check"></i>
+                    <span>Ready to explore</span>
+                </div>
+
+            </div>
+
+
+            <div class="workspace-grid">
+
+                <!-- CHAT -->
+                <section class="chat-panel">
+
+                    <div class="chat-header">
+
+                        <div class="assistant-identity">
+
+                            <div class="assistant-icon">
+                                <i class="fa-solid fa-star-of-life"></i>
+                            </div>
+
+                            <div>
+                                <h3>SanMediK Assistant</h3>
+                                <span><i class="status-dot"></i> Connected to your report</span>
+                            </div>
+
+                        </div>
+
+                        <span class="model-badge">HYBRID RAG</span>
+
+                    </div>
+
+
+                    <div class="chat-messages" id="chatMessages">
+
+                        <div class="welcome-message">
+
+                            <div class="welcome-symbol">
+                                <i class="fa-solid fa-stethoscope"></i>
+                            </div>
+
+                            <span class="section-kicker">REPORT ANALYSIS READY</span>
+
+                            <h2>Let's explore<br>your medical report.</h2>
+
+                            <p>
+                                Ask a question about your report or choose
+                                one of the suggested topics below.
+                            </p>
+
+                        </div>
+
+
+                        <div class="suggestion-heading">
+                            <span>START EXPLORING</span>
+                            <small>Suggested questions</small>
+                        </div>
+
+
+                        <div class="suggestion-grid">
+
+                            <button class="suggestion-card"
+                                data-question="Summarize the main findings in my report.">
+
+                                <i class="fa-solid fa-file-medical"></i>
+                                <span>Report summary</span>
+                                <i class="fa-solid fa-arrow-up-right-from-square arrow"></i>
+
+                            </button>
+
+
+                            <button class="suggestion-card"
+                                data-question="Explain the abnormal laboratory values in my report.">
+
+                                <i class="fa-solid fa-flask"></i>
+                                <span>Abnormal lab results</span>
+                                <i class="fa-solid fa-arrow-up-right-from-square arrow"></i>
+
+                            </button>
+
+
+                            <button class="suggestion-card"
+                                data-question="Explain the medical terms used in my report.">
+
+                                <i class="fa-solid fa-book-medical"></i>
+                                <span>Medical terminology</span>
+                                <i class="fa-solid fa-arrow-up-right-from-square arrow"></i>
+
+                            </button>
+
+
+                            <button class="suggestion-card"
+                                data-question="What follow-up recommendations are written in my report?">
+
+                                <i class="fa-solid fa-clipboard-check"></i>
+                                <span>Report recommendations</span>
+                                <i class="fa-solid fa-arrow-up-right-from-square arrow"></i>
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="chat-composer-area">
+
+                        <div class="chat-composer">
+
+                            <textarea
+                                id="questionInput"
+                                rows="1"
+                                placeholder="Ask a question about your report..."
+                            ></textarea>
+
+                            <button class="send-btn" id="sendBtn" title="Send message">
+                                <i class="fa-solid fa-arrow-up"></i>
+                            </button>
+
+                        </div>
+
+                        <div class="composer-footer">
+
+                            <span>
+                                <i class="fa-solid fa-shield-halved"></i>
+                                Answers grounded in your document
+                            </span>
+
+                            <span>Enter to send</span>
+
+                        </div>
+
+                    </div>
+
+                </section>
+
+
+                <!-- INSIGHTS -->
+                <aside class="insights-panel">
+
+                    <div class="insight-heading">
+
+                        <div>
+                            <span class="section-kicker">DOCUMENT INTELLIGENCE</span>
+                            <h3>Report Overview</h3>
+                        </div>
+
+                        <i class="fa-solid fa-chart-pie"></i>
+
+                    </div>
+
+
+                    <div class="document-summary-card">
+
+                        <div class="summary-icon">
+                            <i class="fa-solid fa-file-lines"></i>
+                        </div>
+
+                        <div>
+                            <span>DOCUMENT STATUS</span>
+                            <strong>Successfully indexed</strong>
+                            <small id="summaryFileName">Your medical report</small>
+                        </div>
+
+                    </div>
+
+
+                    <div class="overview-stat-grid">
+
+                        <div class="overview-stat">
+                            <span>Pages</span>
+                            <strong id="pageCount">—</strong>
+                            <small>Document pages</small>
+                        </div>
+
+                        <div class="overview-stat">
+                            <span>Report</span>
+                            <strong><i class="fa-solid fa-check-circle"></i></strong>
+                            <small>Available for chat</small>
+                        </div>
+
+                    </div>
+
+
+                    <div class="dynamic-insights">
+
+                        <div class="dynamic-insights-header">
+                            <span class="section-kicker">EXPLORE FINDINGS</span>
+                            <span class="live-indicator">● LIVE</span>
+                        </div>
+
+                        <p>
+                            Your report is ready. Ask SanMediK to explore
+                            laboratory results, medical history or
+                            report-listed assessments.
+                        </p>
+
+                        <button class="insight-action" data-question="Summarize the important findings in my report.">
+                            <i class="fa-solid fa-arrow-right"></i>
+                            Explore report findings
+                        </button>
+
+                        <button class="insight-action" data-question="List the laboratory results in my report and explain which ones are marked abnormal.">
+                            <i class="fa-solid fa-arrow-right"></i>
+                            Explore laboratory results
+                        </button>
+
+                        <button class="insight-action" data-question="Summarize the assessment and follow-up plan stated in my report.">
+                            <i class="fa-solid fa-arrow-right"></i>
+                            Explore assessment & plan
+                        </button>
+
+                    </div>
+
+
+                    <div class="medical-disclaimer">
+
+                        <i class="fa-solid fa-circle-info"></i>
+
+                        <p>
+                            SanMediK explains information in your uploaded
+                            document. It does not diagnose conditions or
+                            replace a qualified healthcare professional.
+                        </p>
+
+                    </div>
+
+                </aside>
+
+            </div>
+
+        </section>
+
+
+        <footer class="page-footer">
+
+            <span>SanMediK <span class="footer-divider">/</span> Medical Report Intelligence</span>
+
+            <span>AI-powered document understanding · Not a diagnostic system</span>
+
+        </footer>
+
+    </main>
+
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+ 

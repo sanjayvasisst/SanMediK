@@ -1,0 +1,389 @@
+{
+    "summary": {
+        "total_questions": 20,
+        "average_recall_at_5": 1.0,
+        "answer_correctness_rate": 0.3,
+        "answerability_accuracy": 0.95,
+        "citation_accuracy": 0.65
+    },
+    "details": [
+        {
+            "question": "What is the patient's name?",
+            "expected_answer": "John Doe",
+            "generated_answer": "The patient's name is John Doe [Page 1].",
+            "expected_pages": [
+                1
+            ],
+            "retrieved_pages": [
+                1,
+                3,
+                3,
+                1,
+                1
+            ],
+            "recall_at_5": 1.0,
+            "answer_correctness": true,
+            "answerability_accuracy": 1.0,
+            "citation_accuracy": 1.0
+        },
+        {
+            "question": "What is the age of the patient?",
+            "expected_answer": "38 years",
+            "generated_answer": "The patient is 38 years old [Page 1].",
+            "expected_pages": [
+                1
+            ],
+            "retrieved_pages": [
+                1,
+                1,
+                1,
+                3,
+                3
+            ],
+            "recall_at_5": 1.0,
+            "answer_correctness": true,
+            "answerability_accuracy": 1.0,
+            "citation_accuracy": 1.0
+        },
+        {
+            "question": "What is the patient's date of birth?",
+            "expected_answer": "05/14/1985",
+            "generated_answer": "The report does not contain this information.",
+            "expected_pages": [
+                1
+            ],
+            "retrieved_pages": [
+                1,
+                3,
+                3,
+                1,
+                1
+            ],
+            "recall_at_5": 1.0,
+            "answer_correctness": false,
+            "answerability_accuracy": 0.0,
+            "citation_accuracy": 0.0
+        },
+        {
+            "question": "What is the patient's sex?",
+            "expected_answer": "Male",
+            "generated_answer": "Based on the report, the patient's sex is male [Page 1].",
+            "expected_pages": [
+                1
+            ],
+            "retrieved_pages": [
+                1,
+                3,
+                1,
+                1,
+                1
+            ],
+            "recall_at_5": 1.0,
+            "answer_correctness": true,
+            "answerability_accuracy": 1.0,
+            "citation_accuracy": 1.0
+        },
+        {
+            "question": "Who is the attending physician?",
+            "expected_answer": "Dr. Sarah Jenkins, M.D.",
+            "generated_answer": "Based on the provided report, the electronically signed report is by Dr. Sarah Jenkins, M.D. (Board Certified, Internal Medicine & Cardiology) [Page 3].",
+            "expected_pages": [
+                1
+            ],
+            "retrieved_pages": [
+                3,
+                3,
+                3,
+                1,
+                1
+            ],
+            "recall_at_5": 1.0,
+            "answer_correctness": true,
+            "answerability_accuracy": 1.0,
+            "citation_accuracy": 0.0
+        },
+        {
+            "question": "What is the patient's chief complaint?",
+            "expected_answer": "Intermittent chest tightness and mild shortness of breath upon exertion for the past two weeks.",
+            "generated_answer": "The patient's chief complaint is intermittent chest tightness and mild shortness of breath upon exertion for the past two weeks [Page 1].",
+            "expected_pages": [
+                1
+            ],
+            "retrieved_pages": [
+                1,
+                1,
+                1,
+                3,
+                1
+            ],
+            "recall_at_5": 1.0,
+            "answer_correctness": false,
+            "answerability_accuracy": 1.0,
+            "citation_accuracy": 1.0
+        },
+        {
+            "question": "How long does the patient's chest discomfort take to resolve after rest?",
+            "expected_answer": "5 to 10 minutes of rest",
+            "generated_answer": "The patient's chest discomfort resolves completely within 5 to 10 minutes of rest (Page 1).",
+            "expected_pages": [
+                1
+            ],
+            "retrieved_pages": [
+                1,
+                3,
+                1,
+                3,
+                3
+            ],
+            "recall_at_5": 1.0,
+            "answer_correctness": true,
+            "answerability_accuracy": 1.0,
+            "citation_accuracy": 0.0
+        },
+        {
+            "question": "Does the patient have a history of hypertension?",
+            "expected_answer": "Yes, hypertension was diagnosed in 2021.",
+            "generated_answer": "Yes, the patient was diagnosed with hypertension in 2021, which is currently managed with Lisinopril 10 mg orally once daily (Page 1).",
+            "expected_pages": [
+                1
+            ],
+            "retrieved_pages": [
+                1,
+                1,
+                1,
+                1,
+                3
+            ],
+            "recall_at_5": 1.0,
+            "answer_correctness": false,
+            "answerability_accuracy": 1.0,
+            "citation_accuracy": 0.0
+        },
+        {
+            "question": "What medications is the patient currently taking?",
+            "expected_answer": "Lisinopril 10 mg orally once daily and Atorvastatin 20 mg orally once daily.",
+            "generated_answer": "Based on the provided report, the patient is currently taking:\n- Lisinopril 10 mg orally once daily (Page 1, Page 3)\n- Atorvastatin 20 mg orally once daily (Page 1, Page 3)",
+            "expected_pages": [
+                1
+            ],
+            "retrieved_pages": [
+                1,
+                3,
+                3,
+                1,
+                1
+            ],
+            "recall_at_5": 1.0,
+            "answer_correctness": false,
+            "answerability_accuracy": 1.0,
+            "citation_accuracy": 0.0
+        },
+        {
+            "question": "What is the patient's recorded blood pressure and its status?",
+            "expected_answer": "138/86 mmHg, marked Elevated.",
+            "generated_answer": "Based on the report, the recorded blood pressure is 138/86 mmHg, and its status is \"Elevated\" [Page 1].",
+            "expected_pages": [
+                1
+            ],
+            "retrieved_pages": [
+                1,
+                1,
+                1,
+                3,
+                1
+            ],
+            "recall_at_5": 1.0,
+            "answer_correctness": false,
+            "answerability_accuracy": 1.0,
+            "citation_accuracy": 1.0
+        },
+        {
+            "question": "What is the patient's heart rate?",
+            "expected_answer": "72 bpm, regular, with a reported reference range of 60\u2013100 bpm and status Normal.",
+            "generated_answer": "The patient's heart rate is 72 bpm (Regular) [Page 1].",
+            "expected_pages": [
+                1
+            ],
+            "retrieved_pages": [
+                3,
+                1,
+                1,
+                1,
+                1
+            ],
+            "recall_at_5": 1.0,
+            "answer_correctness": false,
+            "answerability_accuracy": 1.0,
+            "citation_accuracy": 1.0
+        },
+        {
+            "question": "What is the patient's BMI and its reported status?",
+            "expected_answer": "26.4 kg/m\u00b2, marked Overweight.",
+            "generated_answer": "Based on the provided report:\n\n* **BMI:** 26.4 kg/m\u00b2 [Page 1]\n* **Reported status:** Overweight [Page 1]",
+            "expected_pages": [
+                1
+            ],
+            "retrieved_pages": [
+                1,
+                1,
+                1,
+                1,
+                3
+            ],
+            "recall_at_5": 1.0,
+            "answer_correctness": false,
+            "answerability_accuracy": 1.0,
+            "citation_accuracy": 1.0
+        },
+        {
+            "question": "What were the findings of the cardiovascular physical examination?",
+            "expected_answer": "Regular rate and rhythm, normal S1 and S2, no murmurs, rubs, or gallops, and peripheral pulses were 2+ and symmetric bilaterally.",
+            "generated_answer": "Based on the provided report, the cardiovascular physical examination findings are:\n* Regular rate and rhythm\n* Normal S1 and S2\n* No murmurs, rubs, or gallops\n* Peripheral pulses are 2+ and symmetric bilaterally\n\nSource: Page 2",
+            "expected_pages": [
+                2
+            ],
+            "retrieved_pages": [
+                1,
+                1,
+                2,
+                1,
+                3
+            ],
+            "recall_at_5": 1.0,
+            "answer_correctness": false,
+            "answerability_accuracy": 1.0,
+            "citation_accuracy": 0.0
+        },
+        {
+            "question": "What was the patient's total cholesterol level?",
+            "expected_answer": "212 mg/dL, marked High, with a reference range of less than 200 mg/dL.",
+            "generated_answer": "Based on the provided report, the patient's total cholesterol level is 212 mg/dL [Page 3].",
+            "expected_pages": [
+                3
+            ],
+            "retrieved_pages": [
+                3,
+                1,
+                3,
+                1,
+                3
+            ],
+            "recall_at_5": 1.0,
+            "answer_correctness": false,
+            "answerability_accuracy": 1.0,
+            "citation_accuracy": 1.0
+        },
+        {
+            "question": "What was the patient's LDL cholesterol level?",
+            "expected_answer": "134 mg/dL, marked High, with a reference range of less than 100 mg/dL.",
+            "generated_answer": "The patient's LDL cholesterol level is 134 mg/dL [Page 3].",
+            "expected_pages": [
+                3
+            ],
+            "retrieved_pages": [
+                3,
+                3,
+                1,
+                1,
+                3
+            ],
+            "recall_at_5": 1.0,
+            "answer_correctness": false,
+            "answerability_accuracy": 1.0,
+            "citation_accuracy": 1.0
+        },
+        {
+            "question": "What was the patient's fasting blood glucose level?",
+            "expected_answer": "94 mg/dL, with a reference range of 70\u201399 mg/dL and status Normal.",
+            "generated_answer": "The patient's fasting blood glucose level was 94 mg/dL [Page 3].",
+            "expected_pages": [
+                3
+            ],
+            "retrieved_pages": [
+                3,
+                1,
+                1,
+                1,
+                3
+            ],
+            "recall_at_5": 1.0,
+            "answer_correctness": false,
+            "answerability_accuracy": 1.0,
+            "citation_accuracy": 1.0
+        },
+        {
+            "question": "What were the high-sensitivity Troponin I results?",
+            "expected_answer": "Less than 0.01 ng/mL, with a reference range of less than 0.04 ng/mL and status Normal.",
+            "generated_answer": "The High-Sensitivity Troponin I result is < 0.01 ng/mL [Page 3].",
+            "expected_pages": [
+                3
+            ],
+            "retrieved_pages": [
+                3,
+                3,
+                1,
+                3,
+                1
+            ],
+            "recall_at_5": 1.0,
+            "answer_correctness": false,
+            "answerability_accuracy": 1.0,
+            "citation_accuracy": 1.0
+        },
+        {
+            "question": "What were the findings of the 12-lead ECG?",
+            "expected_answer": "Normal sinus rhythm at 72 bpm, normal axis, and no acute ST-segment elevation, ST depression, or T-wave inversions.",
+            "generated_answer": "Based on the report, the findings of the 12-Lead Electrocardiogram (ECG) are:\n* Normal sinus rhythm at 72 bpm.\n* Normal axis.\n* No acute ST-segment elevation, ST depression, or T-wave inversions.\n\nSource: Page 3",
+            "expected_pages": [
+                3
+            ],
+            "retrieved_pages": [
+                1,
+                1,
+                3,
+                1,
+                3
+            ],
+            "recall_at_5": 1.0,
+            "answer_correctness": false,
+            "answerability_accuracy": 1.0,
+            "citation_accuracy": 0.0
+        },
+        {
+            "question": "What additional diagnostic test was scheduled and within what timeframe?",
+            "expected_answer": "An outpatient exercise stress echocardiogram was scheduled within 10 days to evaluate inducible myocardial ischemia.",
+            "generated_answer": "An outpatient exercise stress echocardiogram was scheduled within 10 days to evaluate inducible myocardial ischemia [Page 3].",
+            "expected_pages": [
+                3
+            ],
+            "retrieved_pages": [
+                3,
+                3,
+                3,
+                1,
+                1
+            ],
+            "recall_at_5": 1.0,
+            "answer_correctness": false,
+            "answerability_accuracy": 1.0,
+            "citation_accuracy": 1.0
+        },
+        {
+            "question": "What is the patient's blood group?",
+            "expected_answer": "The report does not contain this information.",
+            "generated_answer": "The report does not contain this information.",
+            "expected_pages": [],
+            "retrieved_pages": [
+                1,
+                1,
+                1,
+                1,
+                3
+            ],
+            "recall_at_5": null,
+            "answer_correctness": true,
+            "answerability_accuracy": 1.0,
+            "citation_accuracy": 1.0
+        }
+    ]
+}

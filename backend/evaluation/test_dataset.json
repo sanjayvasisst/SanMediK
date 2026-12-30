@@ -1,0 +1,124 @@
+
+[
+  {
+    "question": "What is the patient's name?",
+    "expected_answer": "John Doe",
+    "expected_pages": [1],
+    "answerable": true
+  },
+  {
+    "question": "What is the age of the patient?",
+    "expected_answer": "38 years",
+    "expected_pages": [1],
+    "answerable": true
+  },
+  {
+    "question": "What is the patient's date of birth?",
+    "expected_answer": "05/14/1985",
+    "expected_pages": [1],
+    "answerable": true
+  },
+  {
+    "question": "What is the patient's sex?",
+    "expected_answer": "Male",
+    "expected_pages": [1],
+    "answerable": true
+  },
+  {
+    "question": "Who is the attending physician?",
+    "expected_answer": "Dr. Sarah Jenkins, M.D.",
+    "expected_pages": [1],
+    "answerable": true
+  },
+  {
+    "question": "What is the patient's chief complaint?",
+    "expected_answer": "Intermittent chest tightness and mild shortness of breath upon exertion for the past two weeks.",
+    "expected_pages": [1],
+    "answerable": true
+  },
+  {
+    "question": "How long does the patient's chest discomfort take to resolve after rest?",
+    "expected_answer": "5 to 10 minutes of rest",
+    "expected_pages": [1],
+    "answerable": true
+  },
+  {
+    "question": "Does the patient have a history of hypertension?",
+    "expected_answer": "Yes, hypertension was diagnosed in 2021.",
+    "expected_pages": [1],
+    "answerable": true
+  },
+  {
+    "question": "What medications is the patient currently taking?",
+    "expected_answer": "Lisinopril 10 mg orally once daily and Atorvastatin 20 mg orally once daily.",
+    "expected_pages": [1],
+    "answerable": true
+  },
+  {
+    "question": "What is the patient's recorded blood pressure and its status?",
+    "expected_answer": "138/86 mmHg, marked Elevated.",
+    "expected_pages": [1],
+    "answerable": true
+  },
+  {
+    "question": "What is the patient's heart rate?",
+    "expected_answer": "72 bpm, regular, with a reported reference range of 60–100 bpm and status Normal.",
+    "expected_pages": [1],
+    "answerable": true
+  },
+  {
+    "question": "What is the patient's BMI and its reported status?",
+    "expected_answer": "26.4 kg/m², marked Overweight.",
+    "expected_pages": [1],
+    "answerable": true
+  },
+  {
+    "question": "What were the findings of the cardiovascular physical examination?",
+    "expected_answer": "Regular rate and rhythm, normal S1 and S2, no murmurs, rubs, or gallops, and peripheral pulses were 2+ and symmetric bilaterally.",
+    "expected_pages": [2],
+    "answerable": true
+  },
+  {
+    "question": "What was the patient's total cholesterol level?",
+    "expected_answer": "212 mg/dL, marked High, with a reference range of less than 200 mg/dL.",
+    "expected_pages": [3],
+    "answerable": true
+  },
+  {
+    "question": "What was the patient's LDL cholesterol level?",
+    "expected_answer": "134 mg/dL, marked High, with a reference range of less than 100 mg/dL.",
+    "expected_pages": [3],
+    "answerable": true
+  },
+  {
+    "question": "What was the patient's fasting blood glucose level?",
+    "expected_answer": "94 mg/dL, with a reference range of 70–99 mg/dL and status Normal.",
+    "expected_pages": [3],
+    "answerable": true
+  },
+  {
+    "question": "What were the high-sensitivity Troponin I results?",
+    "expected_answer": "Less than 0.01 ng/mL, with a reference range of less than 0.04 ng/mL and status Normal.",
+    "expected_pages": [3],
+    "answerable": true
+  },
+  {
+    "question": "What were the findings of the 12-lead ECG?",
+    "expected_answer": "Normal sinus rhythm at 72 bpm, normal axis, and no acute ST-segment elevation, ST depression, or T-wave inversions.",
+    "expected_pages": [3],
+    "answerable": true
+  },
+  {
+    "question": "What additional diagnostic test was scheduled and within what timeframe?",
+    "expected_answer": "An outpatient exercise stress echocardiogram was scheduled within 10 days to evaluate inducible myocardial ischemia.",
+    "expected_pages": [3],
+    "answerable": true
+  },
+  {
+    "question": "What is the patient's blood group?",
+    "expected_answer": "The report does not contain this information.",
+    "expected_pages": [],
+    "answerable": false
+  }
+]
+ 
