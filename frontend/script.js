@@ -1,5 +1,5 @@
 
-const API_BASE = "http://127.0.0.1:8000";
+const API_BASE = "https://sanmedik.onrender.com";
 
 // Current uploaded report session
 let activeReportId = null;
